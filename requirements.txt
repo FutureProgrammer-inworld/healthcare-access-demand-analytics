@@ -1,0 +1,12 @@
+pandas
+numpy
+duckdb
+pypdf
+pdfplumber
+matplotlib
+seaborn
+scipy
+pytest
+pytest-cov
+requests
+pyarrow
